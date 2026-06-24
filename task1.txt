@@ -1,0 +1,1 @@
+We use git commit to save staged changes to repository.
